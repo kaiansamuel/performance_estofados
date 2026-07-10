@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #16224f;
+  --color-primary-dark: #101a3e;
+  --color-secondary: #1e2f63;
+  --color-accent: #9aa0a6;
+  --color-cream: #f7f7f5;
+  --font-sans: var(--font-inter);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-primary);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+/* Compensa o header fixo ao navegar por âncoras */
+section[id],
+footer[id] {
+  scroll-margin-top: 96px;
+}

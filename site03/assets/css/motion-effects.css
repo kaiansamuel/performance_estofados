@@ -1,0 +1,42 @@
+@keyframes float-soft {
+                0%, 100% { transform: translateY(0); }
+                50% { transform: translateY(-3px); }
+              }
+              @keyframes float-soft-delayed {
+                0%, 100% { transform: translateY(0); }
+                50% { transform: translateY(-4px); }
+              }
+              @keyframes pulse-soft {
+                0%, 100% { transform: scale(1); opacity: 1; }
+                50% { transform: scale(0.96); opacity: 0.85; }
+              }
+              @keyframes slide-x-soft {
+                0%, 100% { transform: translateX(0); }
+                50% { transform: translateX(3px); }
+              }
+              @keyframes scale-y-up {
+                0%, 100% { transform: scaleY(1); }
+                50% { transform: scaleY(1.1); }
+              }
+              @keyframes scale-y-down {
+                0%, 100% { transform: scaleY(1); }
+                50% { transform: scaleY(0.9); }
+              }
+              @keyframes shimmer-soft {
+                0%, 100% { opacity: 0.3; }
+                50% { opacity: 0.7; }
+              }
+              .anim-float { animation: float-soft 4s ease-in-out infinite; }
+              .anim-float-delayed-1 { animation: float-soft-delayed 5s ease-in-out infinite 1s; }
+              .anim-float-delayed-2 { animation: float-soft 4.5s ease-in-out infinite 0.5s; }
+              .anim-float-delayed-3 { animation: float-soft-delayed 6s ease-in-out infinite 2s; }
+              .anim-pulse-soft { animation: pulse-soft 3s ease-in-out infinite; }
+              .anim-slide-x-1 { animation: slide-x-soft 4s ease-in-out infinite; }
+              .anim-slide-x-2 { animation: slide-x-soft 5s ease-in-out infinite 1s; }
+              .anim-slide-x-3 { animation: slide-x-soft 4.5s ease-in-out infinite 0.5s; }
+              .anim-bar-1 { animation: scale-y-up 3s ease-in-out infinite; transform-origin: bottom; }
+              .anim-bar-2 { animation: scale-y-down 4s ease-in-out infinite 0.5s; transform-origin: bottom; }
+              .anim-bar-3 { animation: scale-y-up 3.5s ease-in-out infinite 1s; transform-origin: bottom; }
+              .anim-bar-4 { animation: scale-y-down 4.5s ease-in-out infinite 0.2s; transform-origin: bottom; }
+              .anim-bar-5 { animation: scale-y-up 4s ease-in-out infinite 0.8s; transform-origin: bottom; }
+              .anim-shimmer { animation: shimmer-soft 3s ease-in-out infinite; }

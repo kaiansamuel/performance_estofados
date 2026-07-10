@@ -1,0 +1,12 @@
+- **Tailwind CSS** — framework CSS utility-first usado para layout, responsividade e estilização visual.
+- **Lucide** — biblioteca de ícones usada nos ícones renderizados por `data-lucide`.
+- **Google Fonts** — carrega a família Inter usada na tipografia da interface.
+- **GSAP** — biblioteca de animação usada para revelar palavras, cartões e elementos durante a navegação.
+- **ScrollTrigger** — plugin do GSAP usado para disparar animações conforme o scroll.
+- **Google Analytics / gtag.js** — rastreamento de analytics configurado para a página.
+- **Google Tag Manager / Google Ads conversion script** — scripts externos de mensuração presentes no HTML original.
+- **Supabase Storage** — origem de assets remotos mapeados/precarregados no HTML original.
+- **Aura offline runtime** — runtime capturado usado para resolver assets locais e manter a prévia offline funcional.
+- **HTML5** — estrutura semântica da landing page.
+- **CSS3** — estilos customizados, keyframes, sombras, grids, efeitos e responsividade.
+- **JavaScript** — interações, inicialização de ícones, animações, correções offline e carregamento de assets.
